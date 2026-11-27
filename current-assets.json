@@ -1,7 +1,7 @@
 {
+  "as_of": "2026-11-27T15:11:24.845649Z",
+  "league": "PrimeTime",
   "season": 2026,
-  "as_of": "2026-11-22T00:30:21+00:00",
-  "source": "data/processed/primetime/primetime_2026.json",
   "teams": [
     {
       "roster_id": 1,
@@ -78,14 +78,14 @@
           "position": "QB"
         },
         {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "position": "TE"
-        },
-        {
           "player_id": "9484",
           "name": "Tucker Kraft",
           "position": "TE"
+        },
+        {
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
+          "position": "DEF"
         },
         {
           "player_id": "HOU",
@@ -182,6 +182,11 @@
           "player_id": "LAR",
           "name": "Los Angeles Rams",
           "position": "DEF"
+        },
+        {
+          "player_id": "SF",
+          "name": "San Francisco 49ers",
+          "position": "DEF"
         }
       ]
     },
@@ -189,6 +194,11 @@
       "roster_id": 3,
       "team": "JD 316",
       "players": [
+        {
+          "player_id": "10218",
+          "name": "Xavier Hutchinson",
+          "position": "WR"
+        },
         {
           "player_id": "11563",
           "name": "Bo Nix",
@@ -255,11 +265,6 @@
           "position": "RB"
         },
         {
-          "player_id": "7600",
-          "name": "Pat Freiermuth",
-          "position": "TE"
-        },
-        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB"
@@ -288,11 +293,6 @@
         {
           "player_id": "11646",
           "name": "Jalen Coker",
-          "position": "WR"
-        },
-        {
-          "player_id": "11783",
-          "name": "Ryan Flournoy",
           "position": "WR"
         },
         {
@@ -358,6 +358,11 @@
         {
           "player_id": "NYG",
           "name": "New York Giants",
+          "position": "DEF"
+        },
+        {
+          "player_id": "TB",
+          "name": "Tampa Bay Buccaneers",
           "position": "DEF"
         }
       ]
@@ -432,11 +437,6 @@
           "position": "QB"
         },
         {
-          "player_id": "5012",
-          "name": "Mark Andrews",
-          "position": "TE"
-        },
-        {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR"
@@ -498,11 +498,6 @@
           "position": "TE"
         },
         {
-          "player_id": "5045",
-          "name": "Courtland Sutton",
-          "position": "WR"
-        },
-        {
           "player_id": "6803",
           "name": "Brandon Aiyuk",
           "position": "WR"
@@ -543,11 +538,6 @@
           "position": "QB"
         },
         {
-          "player_id": "DET",
-          "name": "Detroit Lions",
-          "position": "DEF"
-        },
-        {
           "player_id": "PIT",
           "name": "Pittsburgh Steelers",
           "position": "DEF"
@@ -562,11 +552,6 @@
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K"
-        },
-        {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB"
         },
         {
           "player_id": "12490",
@@ -665,11 +650,6 @@
           "position": "WR"
         },
         {
-          "player_id": "12499",
-          "name": "Elic Ayomanor",
-          "position": "WR"
-        },
-        {
           "player_id": "12507",
           "name": "Omarion Hampton",
           "position": "RB"
@@ -680,6 +660,11 @@
           "position": "RB"
         },
         {
+          "player_id": "12718",
+          "name": "Konata Mumpfield",
+          "position": "WR"
+        },
+        {
           "player_id": "260",
           "name": "Josh Johnson",
           "position": "QB"
@@ -688,11 +673,6 @@
           "player_id": "3257",
           "name": "Jacoby Brissett",
           "position": "QB"
-        },
-        {
-          "player_id": "4037",
-          "name": "Chris Godwin Jr.",
-          "position": "WR"
         },
         {
           "player_id": "4881",
@@ -829,6 +809,11 @@
           "player_id": "BAL",
           "name": "Baltimore Ravens",
           "position": "DEF"
+        },
+        {
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
+          "position": "DEF"
         }
       ]
     },
@@ -857,11 +842,6 @@
           "position": "WR"
         },
         {
-          "player_id": "13424",
-          "name": "Seth McGowan",
-          "position": "RB"
-        },
-        {
           "player_id": "2133",
           "name": "Davante Adams",
           "position": "WR"
@@ -874,6 +854,16 @@
         {
           "player_id": "3163",
           "name": "Jared Goff",
+          "position": "QB"
+        },
+        {
+          "player_id": "4147",
+          "name": "Samaje Perine",
+          "position": "RB"
+        },
+        {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
           "position": "QB"
         },
         {
@@ -928,9 +918,9 @@
       "team": "Ales Club",
       "players": [
         {
-          "player_id": "11199",
-          "name": "Emari Demercado",
-          "position": "RB"
+          "player_id": "11292",
+          "name": "Tommy DeVito",
+          "position": "QB"
         },
         {
           "player_id": "11586",
@@ -946,6 +936,11 @@
           "player_id": "11792",
           "name": "Will Reichard",
           "position": "K"
+        },
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB"
         },
         {
           "player_id": "12495",
@@ -1010,11 +1005,6 @@
         {
           "player_id": "GB",
           "name": "Green Bay Packers",
-          "position": "DEF"
-        },
-        {
-          "player_id": "LAC",
-          "name": "Los Angeles Chargers",
           "position": "DEF"
         }
       ]
@@ -1091,11 +1081,6 @@
         {
           "player_id": "8121",
           "name": "Romeo Doubs",
-          "position": "WR"
-        },
-        {
-          "player_id": "9493",
-          "name": "Puka Nacua",
           "position": "WR"
         },
         {
