@@ -1,15 +1,15 @@
 {
   "meta": {
     "cycle": "results",
-    "generated_at": "2026-11-27T15:10:26+00:00",
+    "generated_at": "2026-12-02T02:09:49+00:00",
     "league_key": "primetime",
     "league_name": "PrimeTime",
     "mode": "regular",
     "platform": "sleeper",
     "platform_league_id": "1377155432321138688",
     "season": 2026,
-    "source_week": 11,
-    "week": 11
+    "source_week": 12,
+    "week": 12
   },
   "teams": [
     {
@@ -36,11 +36,12 @@
         "CLE",
         "HOU"
       ],
-      "points_against": 1615.78,
-      "points_for": 1823.02,
+      "points_against": 1781.82,
+      "points_for": 1984.94,
       "prior_week_points": {
         "1": 187.18,
         "10": 183.52,
+        "11": 171.22,
         "2": 160.26,
         "3": 180.68,
         "4": 184.76,
@@ -51,27 +52,27 @@
         "9": 163.12
       },
       "record": {
-        "losses": 4,
+        "losses": 5,
         "ties": 0,
         "wins": 7
       },
       "roster_id": "1",
       "starters": [
-        "9228",
+        "4046",
         "9221",
         "9224",
-        "5872",
+        "8112",
+        "8167",
+        "9484",
         "12526",
-        "9482",
-        "8408",
-        "4046",
+        "9228",
         "13833",
         "HOU"
       ],
       "team": "KillaVision",
       "team_id": "1",
       "waiver_budget_used": 0,
-      "week_points": 171.22
+      "week_points": 161.92
     },
     {
       "eliminated_week": null,
@@ -98,11 +99,12 @@
         "LAR",
         "SF"
       ],
-      "points_against": 1722.12,
-      "points_for": 1694.38,
+      "points_against": 1881.04,
+      "points_for": 1857.4,
       "prior_week_points": {
         "1": 177.5,
         "10": 164.48,
+        "11": 168.5,
         "2": 137.74,
         "3": 159.94,
         "4": 123.18,
@@ -115,25 +117,25 @@
       "record": {
         "losses": 4,
         "ties": 0,
-        "wins": 7
+        "wins": 8
       },
       "roster_id": "2",
       "starters": [
         "11566",
         "13337",
-        "6813",
+        "10219",
         "8144",
         "10229",
         "8131",
         "11584",
         "1373",
         "7839",
-        "KC"
+        "LAR"
       ],
       "team": "GRsUnit",
       "team_id": "2",
       "waiver_budget_used": 0,
-      "week_points": 168.5
+      "week_points": 163.02
     },
     {
       "eliminated_week": null,
@@ -159,11 +161,12 @@
         "CHI",
         "WAS"
       ],
-      "points_against": 1670.66,
-      "points_for": 1725.48,
+      "points_against": 1844.6,
+      "points_for": 1902.96,
       "prior_week_points": {
         "1": 131.96,
         "10": 105.48,
+        "11": 162.52,
         "2": 130.04,
         "3": 129.6,
         "4": 209.92,
@@ -176,7 +179,7 @@
       "record": {
         "losses": 4,
         "ties": 0,
-        "wins": 7
+        "wins": 8
       },
       "roster_id": "3",
       "starters": [
@@ -186,15 +189,15 @@
         "6786",
         "13279",
         "12517",
-        "11610",
+        "4199",
         "12522",
         "3451",
-        "CHI"
+        "WAS"
       ],
       "team": "Maye be Nixed \u2620\ufe0f",
       "team_id": "3",
       "waiver_budget_used": 0,
-      "week_points": 162.52
+      "week_points": 177.48
     },
     {
       "eliminated_week": null,
@@ -219,11 +222,12 @@
         "NYG",
         "TB"
       ],
-      "points_against": 1835.06,
-      "points_for": 1618.8,
+      "points_against": 1988.7,
+      "points_for": 1788.06,
       "prior_week_points": {
         "1": 131.8,
         "10": 203.3,
+        "11": 155.64,
         "2": 159.62,
         "3": 132.52,
         "4": 122.48,
@@ -236,17 +240,17 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 5
+        "wins": 6
       },
       "roster_id": "4",
       "starters": [
         "3294",
-        "8155",
         "4034",
-        "11625",
+        "8155",
         "7569",
+        "13296",
         "4217",
-        "11783",
+        "13298",
         "7523",
         "12185",
         "MIN"
@@ -254,7 +258,7 @@
       "team": "tbach24",
       "team_id": "4",
       "waiver_budget_used": 0,
-      "week_points": 155.64
+      "week_points": 169.26
     },
     {
       "eliminated_week": null,
@@ -266,11 +270,12 @@
         "11557",
         "11559",
         "11583",
-        "12492",
         "12494",
         "13294",
         "13301",
+        "13317",
         "13345",
+        "13394",
         "13414",
         "2020",
         "3198",
@@ -280,11 +285,12 @@
         "9487",
         "JAX"
       ],
-      "points_against": 1606.92,
-      "points_for": 1452.0,
+      "points_against": 1795.48,
+      "points_for": 1578.18,
       "prior_week_points": {
         "1": 175.38,
         "10": 117.2,
+        "11": 142.02,
         "2": 163.2,
         "3": 119.26,
         "4": 120.26,
@@ -295,7 +301,7 @@
         "9": 92.7
       },
       "record": {
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
         "wins": 5
       },
@@ -304,18 +310,18 @@
         "11557",
         "3198",
         "13345",
-        "9487",
-        "6801",
-        "5012",
         "13301",
-        "12494",
+        "13394",
+        "10236",
+        "7567",
+        "4943",
         "2020",
         "JAX"
       ],
       "team": "B.I.T.E.",
       "team_id": "5",
       "waiver_budget_used": 0,
-      "week_points": 142.02
+      "week_points": 126.18
     },
     {
       "eliminated_week": null,
@@ -326,12 +332,10 @@
         "12514",
         "13269",
         "13346",
-        "4017",
         "4866",
         "4983",
         "4993",
         "6803",
-        "6819",
         "7042",
         "8146",
         "8228",
@@ -340,11 +344,12 @@
         "9758",
         "PIT"
       ],
-      "points_against": 1617.42,
-      "points_for": 1645.7,
+      "points_against": 1779.34,
+      "points_for": 1811.74,
       "prior_week_points": {
         "1": 180.88,
         "10": 150.12,
+        "11": 148.24,
         "2": 122.08,
         "3": 171.5,
         "4": 146.0,
@@ -357,25 +362,25 @@
       "record": {
         "losses": 6,
         "ties": 0,
-        "wins": 5
+        "wins": 6
       },
       "roster_id": "6",
       "starters": [
         "9758",
-        "4866",
+        "9509",
         "8228",
         "8146",
         "4983",
         "4993",
-        "12514",
-        "13269",
+        "4866",
+        "4017",
         "7042",
-        "DET"
+        "PIT"
       ],
       "team": "Vladjoseph37",
       "team_id": "6",
       "waiver_budget_used": 0,
-      "week_points": 148.24
+      "week_points": 166.04
     },
     {
       "eliminated_week": null,
@@ -400,11 +405,12 @@
         "BUF",
         "NE"
       ],
-      "points_against": 1541.46,
-      "points_for": 2157.34,
+      "points_against": 1667.64,
+      "points_for": 2345.9,
       "prior_week_points": {
         "1": 163.66,
         "10": 209.64,
+        "11": 210.78,
         "2": 192.28,
         "3": 176.18,
         "4": 190.86,
@@ -417,25 +423,25 @@
       "record": {
         "losses": 2,
         "ties": 0,
-        "wins": 9
+        "wins": 10
       },
       "roster_id": "7",
       "starters": [
         "6770",
-        "12490",
+        "8150",
         "7594",
         "7547",
-        "8137",
+        "12501",
         "1466",
-        "2216",
-        "12545",
+        "8137",
+        "6804",
         "11786",
-        "BUF"
+        "NE"
       ],
       "team": "Yo Soy Fiesta",
       "team_id": "7",
       "waiver_budget_used": 0,
-      "week_points": 210.78
+      "week_points": 188.56
     },
     {
       "eliminated_week": null,
@@ -449,6 +455,7 @@
         "12507",
         "12512",
         "12718",
+        "12773",
         "260",
         "3257",
         "4881",
@@ -461,11 +468,12 @@
         "96",
         "NYJ"
       ],
-      "points_against": 1570.0,
-      "points_for": 1530.56,
+      "points_against": 1726.4,
+      "points_for": 1685.74,
       "prior_week_points": {
         "1": 150.0,
         "10": 121.36,
+        "11": 155.24,
         "2": 140.34,
         "3": 121.26,
         "4": 151.16,
@@ -476,27 +484,27 @@
         "9": 106.0
       },
       "record": {
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
         "wins": 6
       },
       "roster_id": "8",
       "starters": [
         "4984",
-        "5892",
+        "12512",
         "7588",
-        "12499",
+        "12718",
         "11632",
         "8210",
         "12507",
-        "96",
+        "3257",
         "5119",
         "NYJ"
       ],
       "team": "Smash n\u2019 Dash",
       "team_id": "8",
       "waiver_budget_used": 0,
-      "week_points": 155.24
+      "week_points": 155.18
     },
     {
       "eliminated_week": null,
@@ -523,11 +531,12 @@
         "BAL",
         "CIN"
       ],
-      "points_against": 1612.14,
-      "points_for": 1278.66,
+      "points_against": 1781.4,
+      "points_for": 1432.3,
       "prior_week_points": {
         "1": 173.86,
         "10": 75.4,
+        "11": 132.44,
         "2": 81.92,
         "3": 139.62,
         "4": 104.26,
@@ -538,7 +547,7 @@
         "9": 95.66
       },
       "record": {
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
         "wins": 2
       },
@@ -548,17 +557,17 @@
         "8138",
         "12533",
         "11635",
-        "5846",
-        "9480",
         "8134",
+        "9480",
+        "9753",
         "1166",
         "1945",
-        "BAL"
+        "CIN"
       ],
       "team": "bayoklein",
       "team_id": "9",
       "waiver_budget_used": 0,
-      "week_points": 132.44
+      "week_points": 153.64
     },
     {
       "eliminated_week": null,
@@ -585,11 +594,12 @@
         "9997",
         "DEN"
       ],
-      "points_against": 1615.0,
-      "points_for": 1724.26,
+      "points_against": 1792.48,
+      "points_for": 1898.2,
       "prior_week_points": {
         "1": 126.66,
         "10": 169.92,
+        "11": 167.48,
         "2": 157.82,
         "3": 187.48,
         "4": 145.0,
@@ -600,7 +610,7 @@
         "9": 98.0
       },
       "record": {
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
         "wins": 6
       },
@@ -609,10 +619,10 @@
         "3163",
         "5967",
         "12527",
-        "8148",
+        "9488",
         "9997",
         "8130",
-        "13281",
+        "8148",
         "11565",
         "11533",
         "DEN"
@@ -620,7 +630,7 @@
       "team": "Domeage",
       "team_id": "10",
       "waiver_budget_used": 0,
-      "week_points": 167.48
+      "week_points": 173.94
     },
     {
       "eliminated_week": null,
@@ -632,12 +642,12 @@
         "11586",
         "11620",
         "11792",
-        "12469",
         "12495",
         "12518",
         "12524",
         "13287",
         "2449",
+        "2505",
         "6794",
         "7527",
         "7564",
@@ -647,11 +657,12 @@
         "9229",
         "GB"
       ],
-      "points_against": 1548.16,
-      "points_for": 1599.3,
+      "points_against": 1711.18,
+      "points_for": 1758.22,
       "prior_week_points": {
         "1": 158.4,
         "10": 180.36,
+        "11": 90.3,
         "2": 161.96,
         "3": 168.18,
         "4": 135.72,
@@ -662,27 +673,27 @@
         "9": 172.8
       },
       "record": {
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
         "wins": 5
       },
       "roster_id": "11",
       "starters": [
-        "8183",
-        "11199",
+        "7527",
         "12495",
+        "11586",
         "6794",
         "7564",
         "12518",
-        "2449",
         "11620",
+        "9229",
         "11792",
-        "LAC"
+        "GB"
       ],
       "team": "alesclub",
       "team_id": "11",
       "waiver_budget_used": 0,
-      "week_points": 90.3
+      "week_points": 158.92
     },
     {
       "eliminated_week": null,
@@ -708,11 +719,12 @@
         "DAL",
         "SEA"
       ],
-      "points_against": 1762.44,
-      "points_for": 1467.66,
+      "points_against": 1917.62,
+      "points_for": 1624.06,
       "prior_week_points": {
         "1": 116.66,
         "10": 112.52,
+        "11": 97.44,
         "2": 137.76,
         "3": 123.04,
         "4": 160.64,
@@ -725,25 +737,24 @@
       "record": {
         "losses": 9,
         "ties": 0,
-        "wins": 2
+        "wins": 3
       },
       "roster_id": "12",
       "starters": [
-        "6797",
         "12481",
-        "7021",
-        "9500",
+        "7611",
+        "7526",
         "7525",
         "10859",
-        "7526",
-        "13272",
+        "5844",
+        "421",
         "11539",
-        "DAL"
+        "SEA"
       ],
       "team": "kmillzbos617",
       "team_id": "12",
       "waiver_budget_used": 0,
-      "week_points": 97.44
+      "week_points": 156.4
     }
   ],
   "matchups": [
@@ -751,13 +762,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 80.92,
+      "margin": -4.12,
       "matchup_id": "1",
-      "opponent": "alesclub",
-      "opponent_id": "11",
-      "opponent_score": 90.3,
-      "result": "WIN",
-      "score": 171.22,
+      "opponent": "Vladjoseph37",
+      "opponent_id": "6",
+      "opponent_score": 166.04,
+      "result": "LOSS",
+      "score": 161.92,
       "team": "KillaVision",
       "team_id": "1"
     },
@@ -765,41 +776,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -80.92,
+      "margin": 4.12,
       "matchup_id": "1",
       "opponent": "KillaVision",
       "opponent_id": "1",
-      "opponent_score": 171.22,
-      "result": "LOSS",
-      "score": 90.3,
-      "team": "alesclub",
-      "team_id": "11"
-    },
-    {
-      "data_status": {
-        "score": "ACTUAL"
-      },
-      "margin": 7.4,
-      "matchup_id": "2",
-      "opponent": "Vladjoseph37",
-      "opponent_id": "6",
-      "opponent_score": 148.24,
+      "opponent_score": 161.92,
       "result": "WIN",
-      "score": 155.64,
-      "team": "tbach24",
-      "team_id": "4"
-    },
-    {
-      "data_status": {
-        "score": "ACTUAL"
-      },
-      "margin": -7.4,
-      "matchup_id": "2",
-      "opponent": "tbach24",
-      "opponent_id": "4",
-      "opponent_score": 155.64,
-      "result": "LOSS",
-      "score": 148.24,
+      "score": 166.04,
       "team": "Vladjoseph37",
       "team_id": "6"
     },
@@ -807,13 +790,13 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 5.98,
-      "matchup_id": "3",
-      "opponent": "Maye be Nixed \u2620\ufe0f",
-      "opponent_id": "3",
-      "opponent_score": 162.52,
+      "margin": 4.1,
+      "matchup_id": "2",
+      "opponent": "alesclub",
+      "opponent_id": "11",
+      "opponent_score": 158.92,
       "result": "WIN",
-      "score": 168.5,
+      "score": 163.02,
       "team": "GRsUnit",
       "team_id": "2"
     },
@@ -821,41 +804,41 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -5.98,
-      "matchup_id": "3",
+      "margin": -4.1,
+      "matchup_id": "2",
       "opponent": "GRsUnit",
       "opponent_id": "2",
-      "opponent_score": 168.5,
+      "opponent_score": 163.02,
       "result": "LOSS",
-      "score": 162.52,
-      "team": "Maye be Nixed \u2620\ufe0f",
-      "team_id": "3"
+      "score": 158.92,
+      "team": "alesclub",
+      "team_id": "11"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 22.8,
-      "matchup_id": "4",
+      "margin": 15.62,
+      "matchup_id": "3",
       "opponent": "bayoklein",
       "opponent_id": "9",
-      "opponent_score": 132.44,
+      "opponent_score": 153.64,
       "result": "WIN",
-      "score": 155.24,
-      "team": "Smash n\u2019 Dash",
-      "team_id": "8"
+      "score": 169.26,
+      "team": "tbach24",
+      "team_id": "4"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -22.8,
-      "matchup_id": "4",
-      "opponent": "Smash n\u2019 Dash",
-      "opponent_id": "8",
-      "opponent_score": 155.24,
+      "margin": -15.62,
+      "matchup_id": "3",
+      "opponent": "tbach24",
+      "opponent_id": "4",
+      "opponent_score": 169.26,
       "result": "LOSS",
-      "score": 132.44,
+      "score": 153.64,
       "team": "bayoklein",
       "team_id": "9"
     },
@@ -863,27 +846,27 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -25.46,
-      "matchup_id": "5",
+      "margin": 3.54,
+      "matchup_id": "4",
       "opponent": "Domeage",
       "opponent_id": "10",
-      "opponent_score": 167.48,
-      "result": "LOSS",
-      "score": 142.02,
-      "team": "B.I.T.E.",
-      "team_id": "5"
+      "opponent_score": 173.94,
+      "result": "WIN",
+      "score": 177.48,
+      "team": "Maye be Nixed \u2620\ufe0f",
+      "team_id": "3"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 25.46,
-      "matchup_id": "5",
-      "opponent": "B.I.T.E.",
-      "opponent_id": "5",
-      "opponent_score": 142.02,
-      "result": "WIN",
-      "score": 167.48,
+      "margin": -3.54,
+      "matchup_id": "4",
+      "opponent": "Maye be Nixed \u2620\ufe0f",
+      "opponent_id": "3",
+      "opponent_score": 177.48,
+      "result": "LOSS",
+      "score": 173.94,
       "team": "Domeage",
       "team_id": "10"
     },
@@ -891,41 +874,69 @@
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": 113.34,
-      "matchup_id": "6",
+      "margin": -1.22,
+      "matchup_id": "5",
       "opponent": "kmillzbos617",
       "opponent_id": "12",
-      "opponent_score": 97.44,
-      "result": "WIN",
-      "score": 210.78,
-      "team": "Yo Soy Fiesta",
-      "team_id": "7"
+      "opponent_score": 156.4,
+      "result": "LOSS",
+      "score": 155.18,
+      "team": "Smash n\u2019 Dash",
+      "team_id": "8"
     },
     {
       "data_status": {
         "score": "ACTUAL"
       },
-      "margin": -113.34,
+      "margin": 1.22,
+      "matchup_id": "5",
+      "opponent": "Smash n\u2019 Dash",
+      "opponent_id": "8",
+      "opponent_score": 155.18,
+      "result": "WIN",
+      "score": 156.4,
+      "team": "kmillzbos617",
+      "team_id": "12"
+    },
+    {
+      "data_status": {
+        "score": "ACTUAL"
+      },
+      "margin": -62.38,
       "matchup_id": "6",
       "opponent": "Yo Soy Fiesta",
       "opponent_id": "7",
-      "opponent_score": 210.78,
+      "opponent_score": 188.56,
       "result": "LOSS",
-      "score": 97.44,
-      "team": "kmillzbos617",
-      "team_id": "12"
+      "score": 126.18,
+      "team": "B.I.T.E.",
+      "team_id": "5"
+    },
+    {
+      "data_status": {
+        "score": "ACTUAL"
+      },
+      "margin": 62.38,
+      "matchup_id": "6",
+      "opponent": "B.I.T.E.",
+      "opponent_id": "5",
+      "opponent_score": 126.18,
+      "result": "WIN",
+      "score": 188.56,
+      "team": "Yo Soy Fiesta",
+      "team_id": "7"
     }
   ],
   "power_rankings": [
     {
       "components": {
-        "all_play": 0.9090909090909091,
-        "depth": 16.869999999999997,
+        "all_play": 0.9166666666666666,
+        "depth": 66.16,
         "health": 100.0,
-        "recent_scoring": 216.85999999999999,
-        "record": 0.8181818181818182,
-        "season_scoring": 196.12181818181818,
-        "starter_projection": 175.26
+        "recent_scoring": 210.02499999999998,
+        "record": 0.8333333333333334,
+        "season_scoring": 195.49166666666667,
+        "starter_projection": 167.43
       },
       "data_status": "DERIVED",
       "manager": "DannyBoy413",
@@ -934,10 +945,9 @@
       "rank": 1,
       "reasons": [
         "strong record",
-        "strong season scoring",
-        "depth remains a drag"
+        "strong season scoring"
       ],
-      "score": 95.37,
+      "score": 97.75,
       "team": "Yo Soy Fiesta",
       "team_id": "7",
       "weights_used": {
@@ -952,56 +962,24 @@
     },
     {
       "components": {
-        "all_play": 0.7355371900826446,
-        "depth": 30.82,
+        "all_play": 0.5378787878787878,
+        "depth": 53.5,
         "health": 100.0,
-        "recent_scoring": 170.315,
-        "record": 0.6363636363636364,
-        "season_scoring": 165.7290909090909,
-        "starter_projection": 153.39
-      },
-      "data_status": "DERIVED",
-      "manager": "killanomic5",
-      "movement": 0,
-      "previous_rank": 2,
-      "rank": 2,
-      "reasons": [
-        "strong health",
-        "strong all play"
-      ],
-      "score": 67.41,
-      "team": "KillaVision",
-      "team_id": "1",
-      "weights_used": {
-        "all_play": 0.15,
-        "depth": 0.05,
-        "health": 0.05,
-        "recent_scoring": 0.2,
-        "record": 0.2,
-        "season_scoring": 0.2,
-        "starter_projection": 0.15
-      }
-    },
-    {
-      "components": {
-        "all_play": 0.5371900826446281,
-        "depth": 38.33,
-        "health": 100.0,
-        "recent_scoring": 157.055,
-        "record": 0.6363636363636364,
-        "season_scoring": 154.03454545454545,
-        "starter_projection": 178.47
+        "recent_scoring": 163.865,
+        "record": 0.6666666666666666,
+        "season_scoring": 154.78333333333333,
+        "starter_projection": 175.28000000000003
       },
       "data_status": "DERIVED",
       "manager": "GRsUnit",
       "movement": 1,
-      "previous_rank": 4,
-      "rank": 3,
+      "previous_rank": 3,
+      "rank": 2,
       "reasons": [
         "strong starter projection",
         "strong health"
       ],
-      "score": 64.64,
+      "score": 65.07,
       "team": "GRsUnit",
       "team_id": "2",
       "weights_used": {
@@ -1016,27 +994,27 @@
     },
     {
       "components": {
-        "all_play": 0.5702479338842975,
-        "depth": 38.04,
+        "all_play": 0.7121212121212122,
+        "depth": 68.66999999999999,
         "health": 90.0,
-        "recent_scoring": 158.645,
-        "record": 0.6363636363636364,
-        "season_scoring": 156.8618181818182,
-        "starter_projection": 151.26
+        "recent_scoring": 169.945,
+        "record": 0.5833333333333334,
+        "season_scoring": 165.41166666666666,
+        "starter_projection": 159.83999999999997
       },
       "data_status": "DERIVED",
-      "manager": "jdamiani07",
+      "manager": "killanomic5",
       "movement": -1,
-      "previous_rank": 3,
-      "rank": 4,
+      "previous_rank": 2,
+      "rank": 3,
       "reasons": [
         "strong depth",
-        "strong record",
+        "strong starter projection",
         "health remains a drag"
       ],
-      "score": 55.27,
-      "team": "Maye be Nixed \u2620\ufe0f",
-      "team_id": "3",
+      "score": 63.23,
+      "team": "KillaVision",
+      "team_id": "1",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1049,24 +1027,25 @@
     },
     {
       "components": {
-        "all_play": 0.5702479338842975,
-        "depth": 23.2,
+        "all_play": 0.5909090909090909,
+        "depth": 43.48,
         "health": 100.0,
-        "recent_scoring": 149.54,
-        "record": 0.5454545454545454,
-        "season_scoring": 156.7509090909091,
-        "starter_projection": 144.09
+        "recent_scoring": 152.33499999999998,
+        "record": 0.5,
+        "season_scoring": 158.18333333333334,
+        "starter_projection": 170.2
       },
       "data_status": "DERIVED",
       "manager": "Domeage",
-      "movement": 0,
+      "movement": 1,
       "previous_rank": 5,
-      "rank": 5,
+      "rank": 4,
       "reasons": [
         "strong health",
-        "strong record"
+        "strong starter projection",
+        "depth remains a drag"
       ],
-      "score": 52.03,
+      "score": 57.16,
       "team": "Domeage",
       "team_id": "10",
       "weights_used": {
@@ -1081,25 +1060,25 @@
     },
     {
       "components": {
-        "all_play": 0.45454545454545453,
-        "depth": 31.040000000000003,
+        "all_play": 0.4772727272727273,
+        "depth": 50.650000000000006,
         "health": 100.0,
-        "recent_scoring": 161.005,
-        "record": 0.45454545454545453,
-        "season_scoring": 147.16363636363636,
-        "starter_projection": 148.74
+        "recent_scoring": 168.01999999999998,
+        "record": 0.5,
+        "season_scoring": 149.005,
+        "starter_projection": 160.39
       },
       "data_status": "DERIVED",
       "manager": "tbach24",
-      "movement": 2,
-      "previous_rank": 8,
-      "rank": 6,
+      "movement": 1,
+      "previous_rank": 6,
+      "rank": 5,
       "reasons": [
         "strong health",
-        "strong depth",
-        "all play remains a drag"
+        "strong starter projection",
+        "season scoring remains a drag"
       ],
-      "score": 48.55,
+      "score": 54.16,
       "team": "tbach24",
       "team_id": "4",
       "weights_used": {
@@ -1114,27 +1093,27 @@
     },
     {
       "components": {
-        "all_play": 0.45454545454545453,
-        "depth": 43.760000000000005,
-        "health": 100.0,
-        "recent_scoring": 112.38000000000001,
-        "record": 0.5454545454545454,
-        "season_scoring": 139.14181818181817,
-        "starter_projection": 144.84
+        "all_play": 0.5984848484848485,
+        "depth": 56.099999999999994,
+        "health": 90.0,
+        "recent_scoring": 152.93,
+        "record": 0.6666666666666666,
+        "season_scoring": 158.58,
+        "starter_projection": 137.25
       },
       "data_status": "DERIVED",
-      "manager": "barron344512",
-      "movement": 2,
-      "previous_rank": 9,
-      "rank": 7,
+      "manager": "jdamiani07",
+      "movement": -2,
+      "previous_rank": 4,
+      "rank": 6,
       "reasons": [
+        "strong record",
         "strong depth",
-        "strong health",
-        "recent scoring remains a drag"
+        "health remains a drag"
       ],
-      "score": 41.81,
-      "team": "Smash n\u2019 Dash",
-      "team_id": "8",
+      "score": 50.94,
+      "team": "Maye be Nixed \u2620\ufe0f",
+      "team_id": "3",
       "weights_used": {
         "all_play": 0.15,
         "depth": 0.05,
@@ -1147,25 +1126,25 @@
     },
     {
       "components": {
-        "all_play": 0.4793388429752066,
-        "depth": 9.45,
+        "all_play": 0.49242424242424243,
+        "depth": 27.83,
         "health": 100.0,
-        "recent_scoring": 149.73000000000002,
-        "record": 0.45454545454545453,
-        "season_scoring": 149.60909090909092,
-        "starter_projection": 134.63
+        "recent_scoring": 156.15,
+        "record": 0.5,
+        "season_scoring": 150.97833333333332,
+        "starter_projection": 134.04
       },
       "data_status": "DERIVED",
       "manager": "Vladjoseph37",
-      "movement": -2,
-      "previous_rank": 6,
-      "rank": 8,
+      "movement": 1,
+      "previous_rank": 8,
+      "rank": 7,
       "reasons": [
         "strong health",
         "strong record",
         "depth remains a drag"
       ],
-      "score": 41.43,
+      "score": 43.2,
       "team": "Vladjoseph37",
       "team_id": "6",
       "weights_used": {
@@ -1180,29 +1159,30 @@
     },
     {
       "components": {
-        "all_play": 0.4628099173553719,
-        "depth": null,
+        "all_play": 0.4318181818181818,
+        "depth": 62.58,
         "health": 100.0,
-        "recent_scoring": 142.175,
-        "record": 0.45454545454545453,
-        "season_scoring": 145.39090909090908,
-        "starter_projection": 115.92
+        "recent_scoring": 134.445,
+        "record": 0.5,
+        "season_scoring": 140.47833333333332,
+        "starter_projection": 144.82
       },
       "data_status": "DERIVED",
-      "manager": "alesclub",
-      "movement": -2,
+      "manager": "barron344512",
+      "movement": -1,
       "previous_rank": 7,
-      "rank": 9,
+      "rank": 8,
       "reasons": [
         "strong health",
-        "strong record",
-        "starter projection remains a drag"
+        "strong depth",
+        "recent scoring remains a drag"
       ],
-      "score": 36.38,
-      "team": "alesclub",
-      "team_id": "11",
+      "score": 41.59,
+      "team": "Smash n\u2019 Dash",
+      "team_id": "8",
       "weights_used": {
         "all_play": 0.15,
+        "depth": 0.05,
         "health": 0.05,
         "recent_scoring": 0.2,
         "record": 0.2,
@@ -1212,13 +1192,46 @@
     },
     {
       "components": {
-        "all_play": 0.2975206611570248,
-        "depth": 27.209999999999997,
+        "all_play": 0.45454545454545453,
+        "depth": 42.660000000000004,
         "health": 100.0,
-        "recent_scoring": 118.905,
-        "record": 0.45454545454545453,
-        "season_scoring": 132.0,
-        "starter_projection": 127.02000000000001
+        "recent_scoring": 150.595,
+        "record": 0.4166666666666667,
+        "season_scoring": 146.51833333333335,
+        "starter_projection": 136.11
+      },
+      "data_status": "DERIVED",
+      "manager": "alesclub",
+      "movement": 0,
+      "previous_rank": 9,
+      "rank": 9,
+      "reasons": [
+        "strong health",
+        "strong recent scoring",
+        "starter projection remains a drag"
+      ],
+      "score": 39.92,
+      "team": "alesclub",
+      "team_id": "11",
+      "weights_used": {
+        "all_play": 0.15,
+        "depth": 0.05,
+        "health": 0.05,
+        "recent_scoring": 0.2,
+        "record": 0.2,
+        "season_scoring": 0.2,
+        "starter_projection": 0.15
+      }
+    },
+    {
+      "components": {
+        "all_play": 0.2727272727272727,
+        "depth": 57.93,
+        "health": 100.0,
+        "recent_scoring": 119.525,
+        "record": 0.4166666666666667,
+        "season_scoring": 131.51500000000001,
+        "starter_projection": 128.33
       },
       "data_status": "DERIVED",
       "manager": "jsoares7711",
@@ -1230,7 +1243,7 @@
         "strong depth",
         "recent scoring remains a drag"
       ],
-      "score": 28.69,
+      "score": 25.73,
       "team": "B.I.T.E.",
       "team_id": "5",
       "weights_used": {
@@ -1245,13 +1258,13 @@
     },
     {
       "components": {
-        "all_play": 0.33884297520661155,
-        "depth": 13.73,
+        "all_play": 0.3333333333333333,
+        "depth": 27.93,
         "health": 100.0,
-        "recent_scoring": 126.74,
-        "record": 0.18181818181818182,
-        "season_scoring": 133.42363636363638,
-        "starter_projection": 110.58
+        "recent_scoring": 126.44999999999999,
+        "record": 0.25,
+        "season_scoring": 135.33833333333334,
+        "starter_projection": 114.57999999999998
       },
       "data_status": "DERIVED",
       "manager": "kmillzbos617",
@@ -1261,9 +1274,9 @@
       "reasons": [
         "strong health",
         "strong season scoring",
-        "record remains a drag"
+        "starter projection remains a drag"
       ],
-      "score": 17.12,
+      "score": 17.34,
       "team": "kmillzbos617",
       "team_id": "12",
       "weights_used": {
@@ -1278,13 +1291,13 @@
     },
     {
       "components": {
-        "all_play": 0.19008264462809918,
-        "depth": 21.36,
-        "health": 100.0,
-        "recent_scoring": 103.545,
-        "record": 0.18181818181818182,
-        "season_scoring": 116.24181818181819,
-        "starter_projection": 138.07
+        "all_play": 0.18181818181818182,
+        "depth": 40.36,
+        "health": 90.0,
+        "recent_scoring": 114.285,
+        "record": 0.16666666666666666,
+        "season_scoring": 119.35833333333333,
+        "starter_projection": 134.2
       },
       "data_status": "DERIVED",
       "manager": "bayoklein",
@@ -1292,11 +1305,11 @@
       "previous_rank": 12,
       "rank": 12,
       "reasons": [
-        "strong health",
         "strong starter projection",
+        "strong depth",
         "record remains a drag"
       ],
-      "score": 12.81,
+      "score": 6.38,
       "team": "bayoklein",
       "team_id": "9",
       "weights_used": {
@@ -1323,8 +1336,8 @@
   },
   "trade_activity": {
     "completed_count": 5,
-    "as_of": "2026-11-27T15:11:24.845649Z",
-    "through_week": 12
+    "as_of": "2026-12-02T02:03:07.559593Z",
+    "through_week": 13
   },
   "prediction_accuracy": {
     "status": "UNAVAILABLE",
